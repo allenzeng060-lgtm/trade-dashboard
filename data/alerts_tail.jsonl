@@ -1,4 +1,3 @@
-{"time":"2026-11-15T04:15:29+08:00","symbol":"AAVEUSDT","signal":"break_24h_low","value":-0.07888,"value_unit":"percent","price":101.34,"quote_volume_24h":13369591.81669,"high_24h":113.72,"low_24h":101.33,"details":{"prev_low_24h":101.42}}
 {"time":"2026-11-15T04:15:29+08:00","symbol":"NEARUSDT","signal":"break_24h_low","value":-0.032701,"value_unit":"percent","price":3.057,"quote_volume_24h":96816399.948,"high_24h":3.55,"low_24h":3.054,"details":{"prev_low_24h":3.058}}
 {"time":"2026-11-15T04:15:29+08:00","symbol":"CFXUSDT","signal":"break_24h_low","value":-0.145096,"value_unit":"percent","price":0.03441,"quote_volume_24h":1666151.60317,"high_24h":0.04056,"low_24h":0.03439,"details":{"prev_low_24h":0.03446}}
 {"time":"2026-11-15T04:15:29+08:00","symbol":"SHIBUSDT","signal":"break_24h_low","value":-0.25641,"value_unit":"percent","price":3.89e-06,"quote_volume_24h":3505545.30603134,"high_24h":4.32e-06,"low_24h":3.89e-06,"details":{"prev_low_24h":3.9e-06}}
@@ -788,3 +787,4 @@
 {"time":"2026-11-18T16:45:30+08:00","symbol":"MEGAUSDT","signal":"break_24h_high","value":0.300413,"value_unit":"percent","price":0.05342,"quote_volume_24h":2559570.112659,"high_24h":0.05342,"low_24h":0.0494,"details":{"prev_high_24h":0.05326}}
 {"time":"2026-11-18T16:46:10+08:00","symbol":"ZKUSDT","signal":"break_24h_high","value":0.121212,"value_unit":"percent","price":0.00826,"quote_volume_24h":1648290.353,"high_24h":0.00826,"low_24h":0.00751,"details":{"prev_high_24h":0.00825}}
 {"time":"2026-11-19T02:53:09+08:00","symbol":"AVGOBUSDT","signal":"break_24h_high","value":0.151707,"value_unit":"percent","price":356.49,"quote_volume_24h":3214770.2475,"high_24h":356.5,"low_24h":335.97,"details":{"prev_high_24h":355.95}}
+{"time":"2026-11-29T16:17:10+08:00","symbol":"METUSDT","signal":"break_24h_low","value":-0.120992,"value_unit":"percent","price":0.1651,"quote_volume_24h":1348728.1892,"high_24h":0.1901,"low_24h":0.1651,"details":{"prev_low_24h":0.1653}}
